@@ -1,0 +1,7 @@
+{
+  "java.project.referencedLibraries": [
+    "lib/**/*.jar",
+    "Pertemuan4/mysql-connector-j-26.10.0.jar"
+  ],
+  "java.configuration.updateBuildConfiguration": "interactive"
+}
