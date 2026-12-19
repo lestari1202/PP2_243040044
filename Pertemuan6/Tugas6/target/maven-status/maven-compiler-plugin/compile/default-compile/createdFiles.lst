@@ -1,0 +1,10 @@
+JdbcBarangDAO.class
+Main.class
+DbConfig.class
+DaoMemoryTest.class
+BarangTableModel.class
+BarangDAO.class
+LaporanBarang.class
+MemoryBarangDAO.class
+BarangService.class
+Barang.class
